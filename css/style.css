@@ -1,0 +1,38 @@
+.sqm {
+  width: 140px;
+  height: 100px;
+  cursor: pointer;
+  background-color: brown;
+  font-family: system-ui;
+  font-size: 50px;
+  font-weight: 500;
+  text-shadow: 0px 0px 10px #fff;
+  color: #fff;
+}
+.game {
+  width: 90%;
+  background-color: #f0f0f0;
+  font-size: 20px;
+}
+.sqm:hover {
+  background-color: #000;
+}
+@media screen and (max-width:980px) {
+  .sqm {
+    width: 33.33%;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+}
+@media screen and (min-width:1600px) {
+  .sqm {
+    width: 300px;
+  height: 150px;
+
+  }
+  .game {
+    width: 100%;
+  }
+}
